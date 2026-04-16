@@ -1,0 +1,6 @@
+@MakersLoans_HostAddress = http://localhost:5161
+
+GET {{MakersLoans_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
